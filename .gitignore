@@ -8,3 +8,6 @@ __pycache__/
 .artifacts/
 mlflow.db
 mlruns/
+
+# Notas locais
+LOCAL.md

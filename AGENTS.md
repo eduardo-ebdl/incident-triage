@@ -5,11 +5,13 @@ Contexto e comportamento para trabalho neste diretório.
 ## Sobre o projeto
 
 - Projeto de portfólio **em dupla** com um Data Engineer (DE). Databricks (Delta, Vector Search, Workflows).
+- Spec e plano completos ficam fora deste repo: o caminho está em `LOCAL.md` (não versionado). Ler antes de planejar o Estágio 2.
 - **Lado do DE (feito):** 10 fake jobs que falham (um por tipo de exceção Python) + ingestão que grava os
   erros em uma Delta table.
 - **Lado AI/ML (este repo, meu foco):** ler a tabela, agente que classifica/triagem os erros e manda um digest.
 - **Repo:** `https://github.com/eduardo-ebdl/incident-triage`, branch `main`. Trabalhar direto em `main`
   (sem PR/branch por enquanto).
+- Dados sintéticos apenas. Nunca dados reais de empresas ou clientes.
 
 ## Status — Estágio 1 (MVP digest): CONCLUÍDO e verificado contra dado real
 
