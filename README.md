@@ -1,4 +1,4 @@
-# Incident Triage Copilot — AI/ML side
+# Incident Triage Copilot: AI/ML side
 
 Databricks job-failure triage copilot. This is a portfolio project built in a pair with a
 Data Engineer: the DE side creates synthetic failing jobs and ingests failures into a Delta
@@ -8,7 +8,6 @@ with Claude, and sends an actionable digest.
 The goal is not to build a generic chatbot. The goal is a small operational copilot for an
 on-call data engineer: reduce noisy job failures into grouped incidents, likely causes,
 severity, and next actions.
-
 
 ## What it does
 
